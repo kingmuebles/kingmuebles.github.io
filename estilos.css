@@ -104,6 +104,12 @@ h2 { font-size: clamp(28px, 4.2vw, 40px); }
   .portada { padding-top: 72px; }
   .portada + .seccion { padding-top: 64px; }
 }
+/* logo grande a la derecha de la frase (26/11, idea de Agustín): solo con lugar de sobra; en el celu ya está arriba */
+.portada-logo { display: none; }
+@media (min-width: 1200px) {
+  .portada .contenedor { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 56px; }
+  .portada-logo { display: block; width: clamp(280px, 27vw, 360px); height: auto; }
+}
 
 /* secciones */
 .seccion { padding: 72px 0; }
